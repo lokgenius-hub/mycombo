@@ -1,0 +1,48 @@
+WhatsApp Cloud API — Registration Guide
+Step 1 — Create Meta Developer Account
+Go to developers.facebook.com
+Click Get Started → log in with your Facebook account
+Verify your phone number if asked
+Step 2 — Create a Meta App
+Go to developers.facebook.com/apps
+Click Create App
+Select Business as app type → Next
+Fill in:
+App name: Sharda Palace
+Contact email: your email
+Click Create App
+Step 3 — Add WhatsApp Product
+In your app dashboard, scroll down to find WhatsApp → click Set Up
+You'll land on the WhatsApp Getting Started page
+Step 4 — Create / Link Meta Business Account
+It will ask to create or connect a Meta Business Portfolio
+Go to business.facebook.com → create one if you don't have it
+Fill in: Business Name = Sharda Palace, your email, website
+Step 5 — Add Your WhatsApp Number
+Back in WhatsApp setup → click Add phone number
+Enter:
+Display name: Sharda Palace
+Category: Hotel
+Description: your hotel description
+Enter your WhatsApp number: +91 7303584266
+Verify via OTP sent to that number
+⚠️ Important: The number you register cannot be used in regular WhatsApp app anymore. Use a separate SIM/number if you want to keep personal WhatsApp. Many hotels use a dedicated business SIM.
+
+Step 6 — Get Your Credentials
+After verification, from the WhatsApp dashboard copy these 3 values:
+
+What	Where to find
+Phone Number ID	WhatsApp → API Setup → Phone number ID
+WhatsApp Business Account ID	WhatsApp → API Setup
+Temporary Access Token	WhatsApp → API Setup (valid 24h)
+For a permanent token:
+
+Go to Business Settings → System Users → Add → Admin
+Assign the WhatsApp app to the system user
+Generate a permanent token with whatsapp_business_messaging permission
+Step 7 — Set Supabase Secrets
+Step 8 — Tell me when ready
+Once you have the Phone Number ID and Access Token, tell me and I'll update the notify-enquiry edge function to send WhatsApp notifications via Meta's official API — unlimited free tier for receiving messages, 1000 free business-initiated conversations/month.
+
+Timeline: Account approval usually takes 1–3 business days after you submit business verification. The test message API works immediately even before approval.
+
